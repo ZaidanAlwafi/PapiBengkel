@@ -28,6 +28,7 @@ Buka `http://127.0.0.1:4177` di browser.
 - `styles.css` berisi warna, tipografi, komponen, dan pengaturan layar sempit.
 - `app.js` berisi data demo, pemeriksaan formulir, perhitungan estimasi, dan riwayat booking.
 - `assets/` berisi logo dan thumbnail dari referensi Stitch.
+- `docs/design/` berisi HTML, pedoman, dan gambar referensi desain awal.
 
 Formulir berdiri sendiri dengan HTML, CSS, dan JavaScript. Ketersediaan slot adalah simulasi. Riwayat disimpan di `localStorage` untuk asal halaman yang sedang dibuka. Pemesanan asli, akun, dan pembayaran memerlukan integrasi dengan backend PapiBengkel.
 
@@ -42,6 +43,6 @@ Halaman utama website adalah `index.html`.
 4. Klik Deploy. Untuk project yang sudah terhubung ke main, commit baru dapat memicu deployment otomatis.
 5. Jika membuat deployment manual, pilih Deployments > Create Deployment dan masukkan `main` agar Vercel mengambil commit terbaru.
 
-File `code.html`, `DESIGN.md`, dan `screen.png` menyimpan referensi desain awal.
+Referensi desain awal tersimpan di `docs/design/`. Buka `index.html` pada root repo untuk menjalankan website.
 
 Dokumentasi tersedia di [Deploying Git Repositories](https://vercel.com/docs/git).
