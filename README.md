@@ -30,3 +30,17 @@ Buka `http://127.0.0.1:4177` di browser.
 - `assets/` berisi logo dan thumbnail dari referensi Stitch.
 
 Formulir berdiri sendiri dengan HTML, CSS, dan JavaScript. Ketersediaan slot adalah simulasi. Riwayat disimpan di `localStorage` untuk asal halaman yang sedang dibuka. Pemesanan asli, akun, dan pembayaran memerlukan integrasi dengan backend PapiBengkel.
+
+## Hosting melalui Vercel
+
+1. Masuk ke Vercel menggunakan akun GitHub.
+2. Pilih Add New > Project, lalu import repo ZaidanAlwafi/PapiBengkel.
+3. Gunakan branch frontend dengan Root Directory `./`.
+4. File `vercel.json` menetapkan framework Other dan direktori keluaran root.
+5. Klik Deploy dan buka alamat yang tersedia setelah status Ready.
+
+Jika Vercel memakai branch main saat import, ubah Settings > Environments >
+Production > Branch Tracking menjadi frontend, lalu simpan. Buka Deployments >
+Create Deployment dan pilih frontend untuk membuat deployment dari branch ini.
+
+Dokumentasi Vercel tersedia di [Deploying Git Repositories](https://vercel.com/docs/git).
